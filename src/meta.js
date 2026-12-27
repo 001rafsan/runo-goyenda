@@ -11,6 +11,9 @@ const icon = cat => (g, shadow) => {
 const SHORT = ['রহিম', 'বকুল', 'কালু', 'পণ্ডিত', 'সুরুজ', 'বদু', 'হার', 'থালা', 'ঘড়ি', 'বাক্স', 'দলিল', 'মণি', 'বটতলা', 'পোস্ট অফিস', 'চা-দোকান', 'ধানক্ষেত', 'পুকুরপাড়', 'স্টেশন'];
 const PI = Math.PI, SUBS = { W: 'কে?', I: 'কী?', P: 'কোথায়?' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'goyenda', motif: 'smoke', start: 'তদন্ত শুরু', line: 'বাতিটা জ্বালাও, সূত্রগুলো সাজাও', vars: { hot: '#d8ab5c', ink: '#1a0f02', r: '2px', skew: '0deg', track: '-.02em', case: 'uppercase' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffd9a0', glow: [0.9, 0.6, 0.25], core: [1, 0.85, 0.55] },
   key: 'goyenda', tag: 'GOYENDA', top: 'WHO · WHAT · WHERE', piece: 'সূত্র',
   showcase: [['r', 0], ['y', 6], ['g', 12], ['r', 3], ['y', 9], ['g', 15], ['r', 1], ['y', 7], ['g', 13], ['x', 'back']],
   toss: [['r', 2], ['y', 8], ['g', 14], ['r', 4], ['y', 10], ['g', 16], ['r', 5], ['y', 11]],
